@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cinder Sigil — a roguelike deckbuilder</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="embers" aria-hidden="true"></div>
+<main id="stage">
+  <header id="hud" class="hidden">
+    <div class="hud-left">
+      <span id="hud-name">Sella, Ash-Witch</span>
+      <span id="hud-hp" class="pill hp"></span>
+      <span id="hud-gold" class="pill gold"></span>
+    </div>
+    <div class="hud-mid" id="hud-relics" title="Relics"></div>
+    <div class="hud-right">
+      <button id="btn-deck" class="ghost" type="button">Deck <kbd>D</kbd></button>
+      <button id="btn-sound" class="ghost" type="button">Sound: on</button>
+      <span id="hud-floor" class="pill"></span>
+    </div>
+  </header>
+  <section id="screen"></section>
+  <footer id="hintbar"></footer>
+</main>
+<div id="overlay" class="hidden" role="dialog" aria-modal="true">
+  <div id="overlay-card"></div>
+</div>
+<div id="toast" class="hidden"></div>
+<script src="game.js"></script>
+</body>
+</html>
